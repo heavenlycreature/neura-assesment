@@ -7,7 +7,6 @@ from tavily import TavilyClient
 # Create a modular FastAPI router so Feature 2 stays separate from Feature 1
 router = APIRouter(tags=["News Search"])
 
-
 class NewsArticle(BaseModel):
     title: str
     summary: str
